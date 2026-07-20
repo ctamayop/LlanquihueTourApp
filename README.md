@@ -109,7 +109,6 @@ Lee el archivo externo `productos.txt` y convierte sus datos en objetos de tipo 
 
 ---
 
-## ⚙️ Instrucciones para clonar y ejecutar el proyecto
 
 ## ⚙️ Instrucciones para clonar y ejecutar el proyecto
 

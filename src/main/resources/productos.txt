@@ -1,0 +1,4 @@
+Paseo lacustre;Recorrido en embarcación por el lago Llanquihue;25000
+Tour gastronómico;Degustación de productos típicos de la zona;30000
+Ruta cultural;Visita a iglesias y museos de Chiloé;28000
+Traslado turístico;Transporte desde Puerto Montt hasta Llanquihue;18000
